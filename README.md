@@ -17,7 +17,7 @@ This list is automatically updated every day with the latest available opportuni
 | PayPay | Senior Data Science Engineer / Senior Machine Learning Engineer (Applied Insights) | Tokyo, Japan | 2026-10-14 | [Apply](https://grnh.se/3apwasyz4us) |
 | Anthropic | Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance | San Francisco, CA, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) |
 | N26 | Associate Product Designer - Wealth building and Lending | Barcelona, Spain | 2026-11-25 | [Apply](https://n26.com/en-eu/careers/positions/8355849?gh_jid=8355849) |
-| Monzo | Senior Backend Engineer | London, United Kingdom | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
+| Monzo | Senior Backend Engineer | Remote, Cardiff, United Kingdom | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
 | Multiverse Computing | Senior LLM Engineer | Barcelona, Spain | 2026-11-03 | [Apply](https://multiversecomputing.teamtailor.com/jobs/8657602-senior-llm-engineer?promotion=2277939-trackable-share-link-relocate-me) |
 | Picnic | Staff AI Engineer - Agentic Shopping | Amsterdam, Netherlands | 2026-10-08 | [Apply](https://jobs.picnic.app/nl/vacancies?gh_jid=8179444) |
 | Anthropic | Manager, Compliance & Regulatory Operations | New York, NY, United States | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489900008) |
@@ -43,28 +43,28 @@ This list is automatically updated every day with the latest available opportuni
 | Monzo | Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract) | Remote, Cardiff, United Kingdom | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8419136) |
 | Anthropic | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA, United States | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
 | N26 | Compliance and Prevention Associate (Complaints Management) (Fluent German) | Berlin, Germany | 2026-11-03 | [Apply](https://n26.com/en-eu/careers/positions/8349423?gh_jid=8349423) |
-| Monzo | Social Content Manager | Remote, Cardiff, United Kingdom | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8414122) |
+| Monzo | Senior Software Engineer | Barcelona, Spain | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392754) |
 | Anthropic | Program Manager, Cloud Partners | San Francisco, CA, United States | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5491573008) |
 | N26 | Complaints Project Manager - Fluent German | Berlin, Germany | 2026-10-30 | [Apply](https://n26.com/en-eu/careers/positions/8336867?gh_jid=8336867) |
-| Monzo | Creator Marketing Executive | Remote, Cardiff, United Kingdom | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8414096) |
+| Monzo | Strategy & Operations Manager | Dublin, Ireland | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8411444) |
 | Anthropic | Head of Campaign Operations | San Francisco, CA, United States | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5491578008) |
 | N26 | Senior Site Reliability Engineer - Connectivity | Berlin, Germany | 2026-10-23 | [Apply](https://n26.com/en-eu/careers/positions/8219953?gh_jid=8219953) |
-| Monzo | Senior Software Engineer | Barcelona, Spain | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392754) |
+| Monzo | Senior Third Party Risk Manager | Remote, London, United Kingdom | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8195253) |
 | Anthropic | Campaign Manager | San Francisco, CA, United States | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5491575008) |
 | N26 | Senior Manager Business Audit \\| French Market | Paris, France | 2026-10-12 | [Apply](https://n26.com/en-eu/careers/positions/8266560?gh_jid=8266560) |
-| Monzo | Strategy & Operations Manager | Dublin, Ireland | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8411444) |
+| Monzo | Senior Treasury Product Control Analyst | Remote, Cardiff, United Kingdom | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8398665) |
 | Anthropic | Research Engineer, Finetuning | San Francisco, CA, United States | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) |
 | N26 | Data Analyst - Investments | Barcelona, Spain | 2026-10-07 | [Apply](https://n26.com/en-eu/careers/positions/8203962?gh_jid=8203962) |
-| Monzo | Senior Third Party Risk Manager | Remote, London, United Kingdom | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8195253) |
+| Monzo | Staff Brand Designer | London, United Kingdom | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8396136) |
 | Anthropic | Manager, Applied AI Architect | Seoul, South Korea | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5480986008) |
 | N26 | Manager Business Audit \\| Spanish Market | Madrid, Spain | 2026-10-01 | [Apply](https://n26.com/en-eu/careers/positions/8239606?gh_jid=8239606) |
-| Monzo | Senior Treasury Product Control Analyst | Remote, Cardiff, United Kingdom | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8398665) |
+| Monzo | Senior Regulatory Reporting Analyst | London, United Kingdom | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8385865) |
 
 ---
 
 ## 🔄 Last Updated
 
-**2026-11-27 21:04:30 UTC**
+**2026-11-28 19:54:22 UTC**
 
 > This list is automatically updated every day.
 
