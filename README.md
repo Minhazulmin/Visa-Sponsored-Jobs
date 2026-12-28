@@ -31,19 +31,18 @@ This list is automatically updated every day with the latest available opportuni
 | N26 | Senior Product Marketing Manager | Berlin, Germany | 2026-11-11 | [Apply](https://n26.com/en-eu/careers/positions/8364836?gh_jid=8364836) |
 | Anthropic | Procurement Operations Business Partner, Life Sciences | US, United States | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519123008) |
 | Monzo | Data Director, EU | Remote, Barcelona, Spain | 2026-10-07 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8258208) |
-| N26 | Senior Legal Counsel, Employment Law | Berlin, Germany | 2026-11-10 | [Apply](https://n26.com/en-eu/careers/positions/8370910?gh_jid=8370910) |
+| N26 | Manager für Beschwerdeaudits | Berlin, Germany | 2026-11-09 | [Apply](https://n26.com/en-eu/careers/positions/8364763?gh_jid=8364763) |
 | Anthropic | Head of Strategy & Operations, Hiring Programs | US, United States | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518785008) |
 | Monzo | Staff Data Scientist | Remote, Barcelona, Spain | 2026-09-30 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8232732) |
-| N26 | Manager für Beschwerdeaudits | Berlin, Germany | 2026-11-09 | [Apply](https://n26.com/en-eu/careers/positions/8364763?gh_jid=8364763) |
+| N26 | Complaints Compliance Manager | Berlin, Germany | 2026-10-30 | [Apply](https://n26.com/en-eu/careers/positions/8336867?gh_jid=8336867) |
 | Anthropic | Safeguards Enforcement Analyst, Account Abuse | US, United States | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) |
 | Monzo | Disputes Expert | Remote, United Kingdom | 2026-12-24 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8405454) |
-| N26 | Complaints Compliance Manager | Berlin, Germany | 2026-10-30 | [Apply](https://n26.com/en-eu/careers/positions/8336867?gh_jid=8336867) |
+| N26 | Business Audit Manager | Berlin, Germany | 2026-10-01 | [Apply](https://n26.com/en-eu/careers/positions/8242571?gh_jid=8242571) |
 | Anthropic | Safeguards Enforcement Analyst, Child Safety | US, United States | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) |
 | Monzo | Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract) | Remote, Cardiff, United Kingdom | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8500417) |
-| N26 | Business Audit Manager | Berlin, Germany | 2026-10-01 | [Apply](https://n26.com/en-eu/careers/positions/8242571?gh_jid=8242571) |
+| N26 | IT Audit Manager / ICT Service Auditor | Berlin, Germany | 2026-09-30 | [Apply](https://n26.com/en-eu/careers/positions/8239610?gh_jid=8239610) |
 | Anthropic | Safeguards Enforcement Analyst, Health | US, United States | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) |
 | Monzo | Senior FinCrime & Fraud Analyst | Dublin, Ireland | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8498522) |
-| N26 | IT Audit Manager / ICT Service Auditor | Berlin, Germany | 2026-09-30 | [Apply](https://n26.com/en-eu/careers/positions/8239610?gh_jid=8239610) |
 | Anthropic | Safeguards Enforcement Analyst, Cryptography | US, United States | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
 | Monzo | Director of Savings | London, United Kingdom | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8416864) |
 | Anthropic | Technical Incident Manager, Safeguards | US, United States | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518005008) |
@@ -59,7 +58,7 @@ This list is automatically updated every day with the latest available opportuni
 
 ## 🔄 Last Updated
 
-**2026-12-27 17:58:41 UTC**
+**2026-12-28 22:18:01 UTC**
 
 > This list is automatically updated every day.
 
